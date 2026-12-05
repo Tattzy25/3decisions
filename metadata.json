@@ -1,0 +1,6 @@
+{
+  "name": "Clef-Omni Direct Workbench",
+  "description": "Direct cURL execution workbench for Cloudflare Workers AI @cf/cloudflare/clef-omni decision evaluations across text, JSON, and audio.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
